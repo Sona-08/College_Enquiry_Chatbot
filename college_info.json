@@ -1,0 +1,124 @@
+{
+  "name": "Dr. N.G.P. Institute of Technology (Autonomous)",
+  "established": "2007",
+  "type": "Self Financing",
+  "minority_status": "Non Minority",
+  "accreditation": "A+ NAAC accredited",
+  "rating": "4.1/5 (based on reviews)",
+  "contact_info": {
+    "address": "Dr. N.G.P. Nagar, Kalapatti Road, Coimbatore-641048",
+    "phone": "0422-2369102",
+    "fax": "0422-2369106",
+    "website": "http://www.drngpit.ac.in",
+    "email": "info@drngpit.ac.in"
+  },
+  "leadership": {
+    "principal": {
+      "name": "Dr. Su Prabha",
+      "qualification": "B.E. in Electrical and Electronics Engineering, M.E. in Electrical Machines, Ph.D. in Power Systems",
+      "experience": "28 years",
+      "date_of_joining": "22-07-2021"
+    }
+  },
+  "programs": {
+    "undergraduate": [
+      "B.E. BioMedical Engineering",
+      "B.E. Civil Engineering",
+      "B.E. Computer Science and Engineering",
+      "B.E. Electrical and Electronics Engineering",
+      "B.E. Electronics and Communication Engineering",
+      "B.E. Mechanical Engineering",
+      "B.Tech. Artificial Intelligence and Data Science",
+      "B.Tech. Computer Science and Business Systems",
+      "B.Tech. Information Technology",
+      "B.E. Computer Science and Engineering (Cyber Security)"
+    ],
+    "postgraduate": [
+      "M.B.A. Master of Business Administration",
+      "M.E. Computer Science and Engineering",
+      "M.E. Embedded System Technologies",
+      "M.E. Power Electronics and Drives"
+    ],
+    "doctoral": [
+      "Ph.D. Programs available"
+    ]
+  },
+  "admission_requirements": {
+    "undergraduate": {
+      "eligibility": "Class 12 passed with a minimum of 45% aggregate (varies by category)",
+      "accepted_exams": ["TNEA", "CBSE 12th", "Tamil Nadu 12th"],
+      "application_window": "May-June (tentative)"
+    },
+    "postgraduate": {
+      "me_mtech": {
+        "eligibility": "B.E./B.Tech degree with specific eligibility criteria"
+      },
+      "mba": {
+        "eligibility": "Bachelor's degree with a minimum duration of three years and required percentage"
+      }
+    },
+    "phd": {
+      "eligibility": "Postgraduate degree from a recognized university"
+    }
+  },
+  "application_process": {
+    "steps": [
+      "Visit the official website",
+      "Click on the 'Apply Now' tab",
+      "Fill out the form with required details",
+      "Submit the form"
+    ]
+  },
+  "important_dates": {
+    "tnea_application_release": "May (approximate)",
+    "tancet_results_for_mba_mca": "April 24 (approximate)"
+  },
+  "facilities": {
+    "academic": [
+      "Well-equipped labs",
+      "Library resources"
+    ],
+    "residential": [
+      "Hostel accommodations"
+    ],
+    "recreational": [
+      "Sports facilities"
+    ],
+    "others": [
+      "Research and development centers"
+    ]
+  },
+  "campus_life": {
+    "description": "Dr. N.G.P. Institute of Technology provides a vibrant campus life with opportunities for extracurricular activities and personal development."
+  },
+  "placement": {
+    "description": "The institute has a dedicated placement cell that facilitates employment opportunities for students in reputed companies. Placement reviews highlight competitive salary packages and industry connections.",
+    "features": [
+      "Dedicated placement cell",
+      "Career guidance",
+      "Industry connections"
+    ]
+  },
+  "faqs": [
+    {
+      "question": "What are the undergraduate programs offered?",
+      "answer": "The institute offers B.E. in BioMedical, Civil, Computer Science, Electrical, Electronics, Mechanical Engineering and B.Tech in AI & Data Science, CS & Business Systems, Information Technology, and CS & Cyber Security."
+    },
+    {
+      "question": "What is the admission process for undergraduate courses?",
+      "answer": "Admissions are based on Class 12 scores with a minimum of 45% aggregate, through exams like TNEA, CBSE 12th, or Tamil Nadu 12th. Applications open around May-June."
+    },
+    {
+      "question": "Does the college provide hostel facilities?",
+      "answer": "Yes, the college provides hostel accommodations for students."
+    },
+    {
+      "question": "Who is the current principal of the institute?",
+      "answer": "Dr. Su Prabha is the current principal of the institute. She has 28 years of experience and joined on July 22, 2021."
+    },
+    {
+      "question": "Is the institute NAAC accredited?",
+      "answer": "Yes, the institute has an A+ NAAC accreditation."
+    }
+  ]
+}
